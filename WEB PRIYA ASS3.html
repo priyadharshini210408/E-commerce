@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Portal</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul class="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Product Items</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#account">Login/Register</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to Our E-Commerce Portal</h1>
+        <p>Your one-stop shop for everything you need.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Product Items</h2>
+        <div class="item-grid">
+            <div class="item">Product 1</div>
+            <div class="item">Product 2</div>
+            <div class="item">Product 3</div>
+        </div>
+    </section>
+
+    <!-- Login / Registration Section -->
+    <section id="account">
+        <h2>User Login</h2>
+        <form id="loginForm">
+            <input type="email" id="loginEmail" placeholder="Email" required>
+            <input type="password" id="loginPassword" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <h2>User Registration</h2>
+        <form id="registerForm">
+            <input type="text" id="regName" placeholder="Full Name" required>
+            <input type="email" id="regEmail" placeholder="Email" required>
+            <input type="password" id="regPassword" placeholder="Password" required>
+            <input type="password" id="regConfirmPassword" placeholder="Confirm Password" required>
+            <button type="submit">Register</button>
+        </form>
+    </section>
+
+    <!-- Orders, Wishlist, Reviews, Customer Care -->
+    <section id="more">
+        <h2>Orders List</h2>
+        <ul>
+            <li>Order #1001 – Delivered</li>
+            <li>Order #1002 – Shipping</li>
+        </ul>
+
+        <h2>Wishlist</h2>
+        <ul>
+            <li>Smartphone</li>
+            <li>Running Shoes</li>
+        </ul>
+
+        <h2>Comments & Reviews</h2>
+        <p>“Great customer service!”</p>
+        <p>“Loved the quality of the products.”</p>
+
+        <h2>Customer Care</h2>
+        <p>Email: support@shopnow.com</p>
+        <p>Phone: +1 234 567 8900</p>
+
+        <h2>Reporting Options</h2>
+        <button onclick="alert('Report submitted!')">Submit a Report</button>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>You can reach us anytime through our email or phone number.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are a leading e-commerce company dedicated to customer satisfaction.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
